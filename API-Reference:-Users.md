@@ -14,11 +14,9 @@ interface User {
 // TODO: Figure out Spring Security + oAuth data requirements
 ```
 
-## Create User - `POST /users`
-
 ## Get User - `GET /users/:userId`
 
-## Update User - `PUT /users/:userId`
+## Update User - `POST /users`
 Used for updating certain user settings, including timeZone, languages, etc.
 ### UpdateUserRequest 
 ```
