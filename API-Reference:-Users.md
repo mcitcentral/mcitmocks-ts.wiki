@@ -14,7 +14,9 @@ interface User {
 // TODO: Figure out Spring Security + oAuth data requirements
 ```
 
-## Get User - `GET /users/:userId`
+## Get User - `GET /auth/user`
+- Returns user based on embedded cookie.
+
 
 ## Update User - `POST /users`
 Used for updating certain user settings, including timeZone, languages, etc.
