@@ -18,7 +18,7 @@ interface User {
 - Returns user based on embedded cookie.
 
 
-## Update User - `POST /users`
+## Update User - `POST /user`
 Used for updating certain user settings, including timeZone, languages, etc.
 ### UpdateUserRequest 
 ```
